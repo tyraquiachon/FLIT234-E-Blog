@@ -268,7 +268,7 @@ h1, h2, h3 { line-height: 1.2; }
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(var(--stations, 4), 1fr);
+  grid-template-columns: repeat(var(--stations, 4), minmax(0, 1fr));
 }
 .station {
   display: flex;
@@ -904,15 +904,16 @@ blockquote.reflect {
 
 /* ---------- part 2: seven stations ---------- */
 
-.line-section { max-width: 1240px; }
+.line-section { max-width: 1320px; }
 .station { padding: 0 5px; }
 .station-thumb { height: 90px; }
 .station-body { padding: 10px 8px 14px; }
 .station-ko { font-size: .95rem; }
 .station-en { font-size: .8rem; }
+.station .status { font-size: .62rem; padding: 2px 8px; letter-spacing: .04em; }
 
-/* + route map turns vertical once seven cards no longer fit side by side */
-@media (max-width: 1024px) {
+/* + route map turns vertical once the cards no longer fit side by side */
+@media (max-width: 1200px) {
   .line-section { max-width: 640px; }
   .track {
     top: 40px;
@@ -943,4 +944,21 @@ blockquote.reflect {
   .station-card { margin-top: 0; }
   .dot { flex-shrink: 0; margin-top: 30px; }
 
+}
+
+/* ---------- entries 8–9 ---------- */
+
+/* culture shock u-curve */
+.ucurve {
+  margin: 20px 0;
+  padding: 18px;
+  background: var(--paper);
+  border-radius: var(--radius);
+}
+.ucurve svg { display: block; width: 100%; height: auto; }
+.ucurve text {
+  font-family: "Outfit", sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  fill: var(--ink);
 }

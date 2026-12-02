@@ -6,7 +6,9 @@ const entries = [
   { num: "04", ko: "범죄와 정의", en: "Crime & Amanda Knox", icon: "⚖️", page: "entry4.html", thumb: "images/entry4-cover.jpg", open: true },
   { num: "05", ko: "언어와 영화", en: "Language & Film", icon: "🎬", page: "entry5.html", thumb: "images/entry5-cover.jpg", open: true },
   { num: "06", ko: "음식과 식사 예절", en: "Food & Table Manners", icon: "🍜", page: "entry6.html", thumb: "images/entry6-cover.jpg", open: true },
-  { num: "07", ko: "건강", en: "Health", icon: "🩺", page: "entry7.html", thumb: "images/entry7-cover.jpg", open: true }
+  { num: "07", ko: "건강", en: "Health", icon: "🩺", page: "entry7.html", thumb: "images/entry7-cover.jpg", open: true },
+  { num: "08", ko: "문화 충격", en: "Culture Shock", icon: "😵", page: "entry8.html", thumb: "images/entry8-cover.jpg", open: true },
+  { num: "09", ko: "가족과 공동체", en: "Family & Community", icon: "👨‍👩‍👧", page: "entry9.html", thumb: "images/entry9-cover.jpg", open: true }
 ];
 
 // hangul hover headings
