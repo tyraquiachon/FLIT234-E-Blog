@@ -229,3 +229,8 @@ document.querySelectorAll(".speak").forEach((btn) => {
 document.querySelectorAll(".flip").forEach((card) => {
   card.addEventListener("click", () => card.classList.toggle("flipped"));
 });
+
+// observation or judgment answers
+document.querySelectorAll(".choice").forEach((btn) => {
+  btn.addEventListener("click", () => btn.classList.toggle("revealed"));
+});

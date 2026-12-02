@@ -962,3 +962,66 @@ blockquote.reflect {
   font-weight: 600;
   fill: var(--ink);
 }
+
+/* culture iceberg */
+.iceberg {
+  margin: 20px 0;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: linear-gradient(180deg, #eaf6fb 0 22%, #0b5c87 22% 100%);
+}
+.iceberg details {
+  margin: 0 auto;
+  border-radius: 10px;
+  padding: 12px 16px;
+  cursor: pointer;
+}
+.iceberg summary { font-weight: 700; list-style: none; }
+.iceberg summary::-webkit-details-marker { display: none; }
+.iceberg summary::after { content: " +"; opacity: .6; }
+.iceberg details[open] summary::after { content: " −"; }
+.iceberg details p { margin: 8px 0 0; font-size: .92rem; }
+.iceberg .lvl1 { width: 46%; margin-top: 18px; background: #fff; color: var(--ink); }
+.iceberg .waterline {
+  text-align: center;
+  font-size: .72rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: #cfe9f5;
+  padding: 10px 0 8px;
+}
+.iceberg .lvl2 { width: 72%; background: #d9eef7; color: var(--ink); margin-bottom: 10px; }
+.iceberg .lvl3 { width: 94%; background: #b8deee; color: var(--ink); margin-bottom: 18px; }
+
+/* observation or judgment activity */
+.situation {
+  background: var(--paper);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  margin: 16px 0;
+  box-shadow: 0 4px 14px rgba(29, 34, 48, .06);
+}
+.situation h3 { margin: 0 0 6px; font-size: 1.05rem; }
+.situation > p { margin: 0 0 12px; font-size: .93rem; }
+.choices { display: grid; gap: 8px; }
+.choice {
+  display: grid;
+  gap: 6px;
+  text-align: left;
+  font: inherit;
+  font-size: .93rem;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 2px solid var(--locked);
+  background: #fff;
+  color: var(--ink);
+  cursor: pointer;
+  transition: border-color .2s, background .2s;
+}
+.choice:hover { border-color: var(--line2); }
+.choice-tag { display: none; font-size: .85rem; }
+.choice-tag strong { text-transform: uppercase; letter-spacing: .06em; font-size: .75rem; }
+.choice.revealed .choice-tag { display: block; }
+.choice.revealed[data-type="judgment"] { border-color: var(--red); background: #fbeceb; }
+.choice.revealed[data-type="observation"] { border-color: var(--blue); background: #e8eef8; }
+.choice.revealed[data-type="preference"] { border-color: var(--line2); background: #e6f6ec; }
